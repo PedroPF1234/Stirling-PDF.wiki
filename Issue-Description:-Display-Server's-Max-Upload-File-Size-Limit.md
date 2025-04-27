@@ -33,12 +33,12 @@ The following contributions were made in [PR #3334](https://github.com/Stirling-
 ### ⚙️ Backend
 
 - 📄 [`settings.yml.template`](https://github.com/PedroPF1234/Stirling-PDF/blob/eac8ee6a56c8f54997c210d8f8f88862916ac72d/src/main/resources/settings.yml.template)  
-  ➔ Added a new configuration property `uploadLimit` for setting the upload size limit in bytes.  
+  ➔ Added a new configuration property `fileUploadLimit` for setting the upload size limit in bytes.  
   <img width="1395" alt="image" src="https://github.com/user-attachments/assets/662a9873-2a07-4120-a110-6417333caebe" />
 
 
 - 📄 [`ApplicationProperties.java`](https://github.com/PedroPF1234/Stirling-PDF/blob/eac8ee6a56c8f54997c210d8f8f88862916ac72d/src/main/java/stirling/software/SPDF/model/ApplicationProperties.java#L280)  
-  ➔ Mapped the `uploadLimit` value from YAML configuration into the application.  
+  ➔ Mapped the `fileUploadLimit` value from YAML configuration into the application.  
   <img width="1400" alt="image" src="https://github.com/user-attachments/assets/a3bbc192-52ff-4b39-995f-ad87e5a84d72" />
 
 - 📄 [`AppConfig.java`](https://github.com/PedroPF1234/Stirling-PDF/blob/eac8ee6a56c8f54997c210d8f8f88862916ac72d/src/main/java/stirling/software/SPDF/config/AppConfig.java)  
