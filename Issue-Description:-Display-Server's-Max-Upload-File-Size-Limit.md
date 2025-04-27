@@ -33,7 +33,7 @@ The following contributions were made in [PR #3334](https://github.com/Stirling-
 ### ⚙️ Backend
 
 - 📄 [`settings.yml.template`](https://github.com/PedroPF1234/Stirling-PDF/blob/eac8ee6a56c8f54997c210d8f8f88862916ac72d/src/main/resources/settings.yml.template)  
-  ➔ Added a new configuration property `fileUploadLimit` for setting the upload size limit in bytes.  
+  ➔ Added a new configuration property `fileUploadLimit` for setting the upload size limit.  
   <img width="1395" alt="image" src="https://github.com/user-attachments/assets/662a9873-2a07-4120-a110-6417333caebe" />
 
 
