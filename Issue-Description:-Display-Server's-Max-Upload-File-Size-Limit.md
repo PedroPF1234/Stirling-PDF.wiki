@@ -14,7 +14,7 @@ The following contributions were made in [PR #3334](https://github.com/Stirling-
 
 ### ⚙️ Backend
 - **New Configuration Option**:
-  - Added a setting (`uploadLimit`) in the YAML configuration for defining the **maximum upload file size** in bytes. A value of `0` disables the limit.
+  - Added a setting (`fileUploadLimit`) in the YAML configuration for defining the **maximum upload file size**. An empty string will be interpreted as no limit. Setting a number between 0 and 999 followed by one of the following strings '"KB", "MB", "GB"' will define the upload limit.
 - **File Size Validation**:
   - Backend logic enforces this limit and exposes it through Thymeleaf beans for frontend templates.
 - **Localization Support**:
